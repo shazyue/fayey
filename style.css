@@ -1,0 +1,45 @@
+
+    .fixed {
+      position: fixed;
+      bottom: 10px;
+      left: 20px;
+      padding: 10px;
+      text-align: left;
+      border: 3px solid #000000;
+      background: #f4f4f4;
+      border-radius: 10px;
+      max-width: 250px;
+    }
+
+    
+    .wrap {
+      text-align: center;
+      margin: auto;
+      color: deeppink;
+    }
+
+    
+    .main-img {
+      display: block;
+      margin: 20px auto;
+      width: 400px;
+      border-radius: 12px;
+      margin: auto;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0 20px 100px; 
+      margin: auto;
+      background-color: bisque ;
+      width: 50;
+    }
+
+    .lyrics {
+        margin: auto;
+        text-align: center;
+        width: 400px;
+        
+    }
